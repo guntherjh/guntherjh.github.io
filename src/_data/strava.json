@@ -1,5 +1,5 @@
 {
-	"capturedAt": "2026-12-01T23:39:33.948Z",
+	"capturedAt": "2026-12-03T04:47:43.304Z",
 	"activities": [
 		{
 			"type": "Run",
@@ -49,10 +49,10 @@
 	],
 	"stats": {
 		"Run": {
-			"count": 4,
-			"distance": 25286.5,
-			"moving_time": 7062,
-			"elevation_gain": 277
+			"count": 3,
+			"distance": 24349.3,
+			"moving_time": 6796,
+			"elevation_gain": 263
 		}
 	},
 	"runBreakdown": {
