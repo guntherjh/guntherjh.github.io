@@ -1,5 +1,5 @@
 {
-	"capturedAt": "2026-12-05T14:08:58.504Z",
+	"capturedAt": "2026-12-06T14:17:24.071Z",
 	"activities": [
 		{
 			"type": "Run",
@@ -49,17 +49,17 @@
 	],
 	"stats": {
 		"Run": {
-			"count": 3,
-			"distance": 24349.3,
-			"moving_time": 6796,
-			"elevation_gain": 263
+			"count": 2,
+			"distance": 16239.7,
+			"moving_time": 4548,
+			"elevation_gain": 177
 		}
 	},
 	"runBreakdown": {
 		"Road Run": {
-			"count": 3,
-			"distance": 24349.3,
-			"moving_time": 6796,
+			"count": 2,
+			"distance": 16239.7,
+			"moving_time": 4548,
 			"gear": "Nike Pegs"
 		}
 	}
