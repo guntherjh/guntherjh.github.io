@@ -1,6 +1,15 @@
 {
-	"capturedAt": "2026-12-20T10:41:19.659Z",
+	"capturedAt": "2026-12-22T12:31:24.805Z",
 	"activities": [
+		{
+			"type": "Run",
+			"sport_type": "Run",
+			"name": "Suck down some cool air",
+			"distance": 8108.5,
+			"moving_time": 2329,
+			"elevation_gain": 83,
+			"start_date": "2026-12-20T21:38:35Z"
+		},
 		{
 			"type": "Run",
 			"sport_type": "Run",
@@ -36,30 +45,21 @@
 			"moving_time": 2248,
 			"elevation_gain": 86,
 			"start_date": "2026-11-07T21:01:45Z"
-		},
-		{
-			"type": "Run",
-			"sport_type": "Run",
-			"name": "Afternoon Run",
-			"distance": 937.2,
-			"moving_time": 266,
-			"elevation_gain": 14,
-			"start_date": "2026-11-03T21:53:26Z"
 		}
 	],
 	"stats": {
 		"Run": {
-			"count": 1,
-			"distance": 8103.5,
-			"moving_time": 2296,
-			"elevation_gain": 88
+			"count": 2,
+			"distance": 16212,
+			"moving_time": 4625,
+			"elevation_gain": 171
 		}
 	},
 	"runBreakdown": {
 		"Road Run": {
-			"count": 1,
-			"distance": 8103.5,
-			"moving_time": 2296,
+			"count": 2,
+			"distance": 16212,
+			"moving_time": 4625,
 			"gear": "Nike Pegs"
 		}
 	}
