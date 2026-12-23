@@ -1,6 +1,15 @@
 {
-	"capturedAt": "2026-12-22T12:31:24.805Z",
+	"capturedAt": "2026-12-23T12:06:33.483Z",
 	"activities": [
+		{
+			"type": "Run",
+			"sport_type": "Run",
+			"name": "Lunch Run",
+			"distance": 6902.6,
+			"moving_time": 2015,
+			"elevation_gain": 71,
+			"start_date": "2026-12-22T16:48:02Z"
+		},
 		{
 			"type": "Run",
 			"sport_type": "Run",
@@ -36,30 +45,21 @@
 			"moving_time": 2252,
 			"elevation_gain": 89,
 			"start_date": "2026-11-09T16:48:48Z"
-		},
-		{
-			"type": "Run",
-			"sport_type": "Run",
-			"name": "For those about to rock",
-			"distance": 8109.6,
-			"moving_time": 2248,
-			"elevation_gain": 86,
-			"start_date": "2026-11-07T21:01:45Z"
 		}
 	],
 	"stats": {
 		"Run": {
-			"count": 2,
-			"distance": 16212,
-			"moving_time": 4625,
-			"elevation_gain": 171
+			"count": 3,
+			"distance": 23114.6,
+			"moving_time": 6640,
+			"elevation_gain": 242
 		}
 	},
 	"runBreakdown": {
 		"Road Run": {
-			"count": 2,
-			"distance": 16212,
-			"moving_time": 4625,
+			"count": 3,
+			"distance": 23114.6,
+			"moving_time": 6640,
 			"gear": "Nike Pegs"
 		}
 	}
