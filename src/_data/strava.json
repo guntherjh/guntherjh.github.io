@@ -1,6 +1,15 @@
 {
-	"capturedAt": "2026-12-25T12:01:18.341Z",
+	"capturedAt": "2026-12-26T11:32:45.206Z",
 	"activities": [
+		{
+			"type": "Run",
+			"sport_type": "Run",
+			"name": "Why was everyone offering me Jell-O shots?",
+			"distance": 8090.3,
+			"moving_time": 2269,
+			"elevation_gain": 92,
+			"start_date": "2026-12-25T18:41:43Z"
+		},
 		{
 			"type": "Run",
 			"sport_type": "Run",
@@ -36,30 +45,21 @@
 			"moving_time": 3484,
 			"elevation_gain": 0,
 			"start_date": "2026-11-23T00:02:50Z"
-		},
-		{
-			"type": "Run",
-			"sport_type": "Run",
-			"name": "Lunch Run",
-			"distance": 8136.2,
-			"moving_time": 2252,
-			"elevation_gain": 89,
-			"start_date": "2026-11-09T16:48:48Z"
 		}
 	],
 	"stats": {
 		"Run": {
-			"count": 2,
-			"distance": 15011.1,
-			"moving_time": 4344,
-			"elevation_gain": 154
+			"count": 3,
+			"distance": 23101.4,
+			"moving_time": 6613,
+			"elevation_gain": 246
 		}
 	},
 	"runBreakdown": {
 		"Road Run": {
-			"count": 2,
-			"distance": 15011.1,
-			"moving_time": 4344,
+			"count": 3,
+			"distance": 23101.4,
+			"moving_time": 6613,
 			"gear": "Nike Pegs"
 		}
 	}
